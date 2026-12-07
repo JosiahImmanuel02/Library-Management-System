@@ -1,8 +1,6 @@
 # Library-Management-System
 # Reg No: 212223043003
 # Name: JOSIAH IMMANUEL A
-# Date: 11.02.2026
-
 
 # AIM:
 To develop the Library Management System using Star UML
